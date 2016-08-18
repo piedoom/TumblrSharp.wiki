@@ -1,6 +1,14 @@
-This TumblrSharp version is currently **not** on Nuget.  If you download from the Nuget servers, you'll get the outdated Codeplex version.  
+TumblrSharp is currently on Nuget as `New TumblrSharp`.  If you want TumblrSharp just for your own use, and don't wish to develop it further, simply use Nuget.
 
-Here's how to add TumblrSharp your project!  The following is for Visual Studio users, but the same steps can be used for Xamarin studio, etc. with little modification.
+```ps
+Install-Package NewTumblrSharp
+```
+
+**Important:** Although TumblrSharp originally supported Windows 8 and RT versions, this new version will only maintain the .net45 version.
+
+If you'd like to use TumblrSharp via its source code to continue development, there are two methods.
+
+The following is for Visual Studio users, but the same steps can be used for Xamarin studio, etc. with little modification.
 
 Method 1: Adding Projects as References
 ========
@@ -19,3 +27,4 @@ Method 2: Compiling and adding DLLs
 1. Clone or download the repository 
 2. Build all included projects
 3. Add references to the `.dll` files in your project
+
