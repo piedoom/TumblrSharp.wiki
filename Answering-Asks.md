@@ -13,20 +13,6 @@ Example
 
 Let's assume we've already [Authenticated](Authenticating), and have a Tumblr `Client`.
 
-```cs
-
-// first, we get a list of all posts
-BasePost[] inbox = Client.GetSubmissionPostsAsync(TUMBLR_BLOG_NAME);
-
-// loop through our inbox
-foreach (var message in inbox)
-{
-    // cast our generic BasePost to an AnswerPost to expose relevant information
-    AnswerPost ask = (AnswerPost)message;
-    
-    // edit our post and publish
-    Client.EditPostAsync(TUMBLR_BLOG_NAME, ask.Id, PostData.CreateAnswer(answer: "my response", tags: new string[0], state: PostCreationStatePublished));
-}
-```
+<script src="https://gist.github.com/piedoom/f03e5cf56ef5136899627343347e57a1.js"></script>
 
 It's worth noting that the above implements two fixes to the original `TumblrSharp` package.  The new static method `CreateAnswer` is necessary for building a correct edit.  Additionally, New TumblrSharp will ALWAYS send the post `state`, whereas older versions would suppress states of `published`, making it impossible to publish asks.
