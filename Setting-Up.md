@@ -17,9 +17,8 @@ This method is preferred, as you can easily change the TumblrSharp source if nee
 
 1. Clone or download the repository
 2. Open the project in which you wish to use TumblrSharp
-3. Add the `.csproj` files in the `TumblrSharp.Client` and `TumblrSharp` folders to your solution.
-4. Depending on your platform, add the `.csproj` file from `TumblrSharp.Net45`, `TumblrSharp.WP8`, or `TumblrSharp.WinRT`.  If you're not sure what you need, it should be safe to stick with `TumblrSharp.Net45`.
-5. Add references to all 3 newly added projects in your main project
+3. Add the `TumblrSharp.sln` project files to your solution.
+4. Add references to all 3 newly added projects in your main project
 
 Method 2: Compiling and adding DLLs
 =====
