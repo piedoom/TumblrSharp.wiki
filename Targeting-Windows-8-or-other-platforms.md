@@ -13,3 +13,5 @@ and
 `TumblrClientFactory`.
 
 I have not yet tested this library on UWP, although I would assume it works fine.  If not, please open an issue and it will be added.
+
+It is worth noting that the original TumblrSharp also supported WindowsRT and Windows 8, however this new repository only supports Net45 at the moment, as RT and Win8 are outdated.  However, in the edge case that you need either of these, you can download the original TumblrSharp binaries and add a reference to the respective DLL.  Tumblr Auth has not changed in *years*, so it is unlikely that a breaking change will be introduced for some time.
