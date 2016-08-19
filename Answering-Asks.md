@@ -13,6 +13,6 @@ Example
 
 Let's assume we've already [Authenticated](Authenticating), and have a Tumblr `Client`.
 
-<script src="https://gist.github.com/piedoom/f03e5cf56ef5136899627343347e57a1.js"></script>
+https://gist.github.com/piedoom/f03e5cf56ef5136899627343347e57a1#file-pubishingasks-cs
 
 It's worth noting that the above implements two fixes to the original `TumblrSharp` package.  The new static method `CreateAnswer` is necessary for building a correct edit.  Additionally, New TumblrSharp will ALWAYS send the post `state`, whereas older versions would suppress states of `published`, making it impossible to publish asks.
