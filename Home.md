@@ -1,3 +1,18 @@
-Welcome to the TumblrSharp wiki!
+Welcome to the TumblrSharp wiki!  To get you started, here's a few FAQs.  If you need more in-detail documentation,
+click some links on the sidebar.
 
-This is the place where TumblrSharp will be documented.  If you have any suggestions, please feel free to edit, or submit an issue with a request.
+Can I use TumblrSharp?
+======
+
+Yes!  Everything here is a PCL, so it should work with anything from Windows RT to Silverlight to Desktop.
+
+Something isn't working as specified in the documentation!
+======
+This repository will always be up-to-date, and it sometimes might fall out of sync with the NuGet servers.
+If you need a feature right away, it's best to clone this repository instead of using NuGet.  For more information, check out
+[Setting Up.](Setting-Up)
+
+I need help!
+======
+
+If you need help with something not currently documented, please submit an issue with a tutorial request!
