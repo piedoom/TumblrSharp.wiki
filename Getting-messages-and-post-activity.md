@@ -3,3 +3,8 @@ Unfortunately, instant-messaging and activity endpoints are not supported by the
 It is technically possible, but TumblrSharp will not be implementing this functionality, as it isn't future-proof, and distributing Tumblr's API keys in an open-source project isn't respectful to their service.
 
 It is unclear when these endpoints will be opened to the public. 
+
+Doing it yourself
+======
+
+If you really want to get this working, it's possible with the help of a few tools.  Use [mitmproxy](https://mitmproxy.org/) to capture HTTP traffic between your phone running the application and Tumblr servers.  You can use this to discover undocumented endpoints.  You'll also need to extract Tumblr's official API keys from the app itself.
