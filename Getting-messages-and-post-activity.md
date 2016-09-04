@@ -1,0 +1,3 @@
+Unfortunately, instant-messaging and activity endpoints are not supported by the TumblrSharp library.  Although the endpoints *exist*, they are restricted to official Tumblr consumer keys and consumer secrets.  Although it is possible to extract the `consumer_key` and `consumer_secret` from the official Tumblr Android app (as the [Ouga Windows app](https://www.microsoft.com/en-us/store/p/ouga/9nblggh6gvhj) has successfully done), Tumblr will give you either a `404` or `401` error when trying to access the resource with your own app keys.
+
+It is unclear when these endpoints will be opened to the public. 
