@@ -1,8 +1,6 @@
 ### Setting Up
 
-[Home](https://github.com/piedoom/TumblrSharp/wiki)
-
-[Setting Up](https://github.com/piedoom/TumblrSharp/wiki/Setting-Up)
+[Home](https://github.com/piedoom/TumblrSharp/wiki) [Setting Up](https://github.com/piedoom/TumblrSharp/wiki/Setting-Up)
 
 [Getting Messages and Post Activity](https://github.com/piedoom/TumblrSharp/wiki/Getting-messages-and-post-activity)
 
