@@ -1,19 +1,19 @@
 ### Setting Up
 
-[Home](https://github.com/piedoom/TumblrSharp/wiki) 
+[Home](wiki) 
 
-[Setting Up](https://github.com/piedoom/TumblrSharp/wiki/Setting-Up)
+[Setting Up](Setting-Up)
 
-[Getting Messages and Post Activity](https://github.com/piedoom/TumblrSharp/wiki/Getting-messages-and-post-activity)
+[Getting Messages and Post Activity](Getting-messages-and-post-activity)
 
-[Targeting Windows 8 and Other Platforms](https://github.com/piedoom/TumblrSharp/wiki/Targeting-Windows-8-Metro-and-other-platforms)
+[Targeting Windows 8 and Other Platforms](Targeting-Windows-8-Metro-and-other-platforms)
 
 ------
 
 ### Examples and Tutorials
 
-[Authenticating](https://github.com/piedoom/TumblrSharp/wiki/Authenticating)
+[Authenticating](Authenticating)
 
-[Creating a Post](https://github.com/piedoom/TumblrSharp/wiki/Creating-a-Post)
+[Creating a Post](Creating-a-Post)
 
-[Answering Asks](https://github.com/piedoom/TumblrSharp/wiki/Answering-Asks)
+[Answering Asks](Answering-Asks)
