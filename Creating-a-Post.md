@@ -1,6 +1,6 @@
 TumblrSharp provides methods to easily create posts of all kinds.  Generally, you will use a combination of the `CreatePostAsync` method and the static factory `PostData` methods.
 
-TestPost
+TextPost
 ======
 
 ```cs
