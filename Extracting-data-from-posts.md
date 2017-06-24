@@ -19,21 +19,21 @@ var audio = posts[0].AudioUrl
 We can use a switch to do the latter efficiently.
 
 ```cs
-    for (var i = 0; i < posts.Length; i++)
+for (var i = 0; i < posts.Length; i++)
+{
+    // convenient to set `posts[i]` to var post
+    var post = posts[i];
+    switch (post.Type)
     {
-        // convenient to set `posts[i]` to var post
-        var post = posts[i];
-        switch (post.Type)
-        {
-            case PostType.Answer:
-                doSomething((AnswerPost)post);
-                break;
-            case PostType.Audio:
-                doSomething((AudioPost)post);
-                break;
-            // etc...
-        }
+        case PostType.Answer:
+            doSomething((AnswerPost)post);
+            break;
+        case PostType.Audio:
+            doSomething((AudioPost)post);
+            break;
+        // etc...
     }
+}
 ```
 
 Within that switch statement we can cast and use all properties of each post, now that we know their specific type.  For example, to get the `AudioUrl` from the problem above, we'd simply do the following within our switch:
