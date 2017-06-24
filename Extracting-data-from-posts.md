@@ -1,3 +1,5 @@
+[Requested by #7](https://github.com/piedoom/TumblrSharp/issues/7)
+
 Let's say you already have a static class `Tumblr` that has a `Client` that you can call API methods from.  In this case, we have a variable "posts" that contains the result of a `GetPostsAsync` call.
 
 How can we use the data from our `GetPostsAsync` method?  Because posts can contain different properties based on their `PostType`, we're going to need to loop over our array and cast each post to the proper type before we can use special properties.  
