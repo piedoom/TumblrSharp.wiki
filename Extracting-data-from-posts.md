@@ -47,5 +47,6 @@ case PostType.Audio:
     var audioUrl = post.AudioUrl;
 ```
     
+Of course, in the real world you would most likely want to consolidate logic into a function instead of a switch.  For this, I recommend using an overloaded function that takes each post type.
 
 
