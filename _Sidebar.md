@@ -16,4 +16,6 @@
 
 [Creating a Post](Creating-a-Post)
 
+[Extracting data from posts](Extracting-data-from-posts)
+
 [Answering Asks](Answering-Asks)
