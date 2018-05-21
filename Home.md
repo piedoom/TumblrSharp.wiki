@@ -4,7 +4,9 @@ click some links on the sidebar.
 Can I use TumblrSharp?
 ======
 
-Yes!  Everything here is a PCL, so it should work with anything from Windows RT to Silverlight to Desktop.
+Yes!  
+* Everything here is a PCL, so it should work with anything from Windows RT to Silverlight to Desktop.
+* This package supports NetStandard from version 1.3 to 2.0 and supports platform independent development.
 
 Something isn't working as specified in the documentation!
 ======
