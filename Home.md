@@ -1,7 +1,7 @@
 Welcome to the TumblrSharp wiki!  To get you started, here's a few FAQs.  If you need more in-detail documentation,
 click some links on the sidebar.
 
-Can I use TumblrSharp?
+Can I use NewTumblrSharp?
 ======
 
 Yes!  
