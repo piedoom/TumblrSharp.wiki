@@ -135,6 +135,9 @@ All Code
 ======
 
 ```cs
+
+Token requestToken;
+
 async void Authenticate()
 {
     // create a new instance of our OAuthClient we will use to authenticate
@@ -144,10 +147,11 @@ async void Authenticate()
         CONSUMER_SECRET);
 
     // Get our request token with the URI scheme "noted://"
-    var requestToken = await oauthClient.GetRequestTokenAsync("noted://");
+    requestToken = await oauthClient.GetRequestTokenAsync("noted://");
 
     // open up the authenticateUrl in the user's default browser
-    var authenticateUrl = "https://www.tumblr.com/oauth/authorize?oauth_token=" + requestToken.Key;
+    // var authenticateUrl = "https://www.tumblr.com/oauth/authorize?oauth_token=" + requestToken.Key;
+    var authenticateUrl = oauthClient.GetAuthorizeUrl(requestToken).AbsoluteUri;
     System.Diagnostics.Process.Start(authenticateUrl);
 }
 
